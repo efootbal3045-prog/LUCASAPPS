@@ -1,0 +1,39 @@
+# LucasApps — pacote para GitHub Pages
+
+## Arquivos
+- `index.html`: página pública do site.
+- `conteudo.js`: textos e cartões exibidos no catálogo.
+- `painel.html`: editor simples para administrar textos e cartões.
+- `.nojekyll`: arquivo auxiliar para publicação estática.
+
+## Ajuste visual desta versão
+- O cartão ilustrativo do topo agora fica reto, sem rotação.
+- A área de destaque foi ajustada para manter alinhamento e espaçamento em telas pequenas.
+- O conteúdo interno do cartão foi redimensionado para evitar aparência desalinhada no celular.
+
+## Como testar
+Abra `index.html` no Firefox. O site usa somente HTML, CSS e JavaScript, sem instalação de bibliotecas.
+
+## Como publicar pelo celular
+1. Entre em https://github.com no Firefox e faça login.
+2. Crie um repositório chamado `lucasapps` (ou outro nome) e deixe-o Público se estiver usando GitHub Free.
+3. Na página do repositório, toque em **Add file** > **Upload files**.
+4. Envie `index.html`, `conteudo.js`, `painel.html` e `.nojekyll` para a raiz do repositório. Envie também este LEIA-ME se quiser.
+5. Confirme em **Commit changes**.
+6. Abra **Settings** > **Pages**.
+7. Em **Build and deployment**, escolha **Deploy from a branch**. Selecione `main` e `/ (root)` e salve.
+8. Aguarde a publicação. O endereço padrão será `https://SEU-USUARIO.github.io/lucasapps/`.
+
+## Como controlar o conteúdo depois
+1. Abra `https://SEU-USUARIO.github.io/lucasapps/painel.html` (troque SEU-USUARIO pelo seu usuário).
+2. Edite o título, a descrição e os cartões.
+3. Toque em **Baixar conteudo.js**.
+4. No GitHub, abra o repositório, escolha **Add file** > **Upload files** e envie o novo `conteudo.js`, substituindo o anterior.
+5. Confirme em **Commit changes**. A página pública atualizará após a publicação.
+
+## Limitações importantes
+- O painel é um editor local: não tem login, banco de dados ou gravação direta no GitHub.
+- Para publicar uma alteração, é necessário enviar o novo `conteudo.js` ao repositório.
+- Não coloque senhas, dados pessoais ou informações privadas nos arquivos: o site publicado é público.
+- Formulários com envio, contas de usuários, comentários e painel administrativo online exigem um serviço de backend, que o GitHub Pages não oferece.
+- O endereço `lucasapps.com.br` é um domínio próprio e precisa ser registrado separadamente. Primeiro publique no endereço gratuito do GitHub Pages.
